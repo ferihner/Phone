@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal neutral phone handset silhouette placeholder inside adaptive safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39.5,33.5C37.8,33.5 36.4,34.8 36.2,36.5C35.2,44.4 37.9,52.8 44.3,59.7C50.7,66.6 58.9,69.8 66.8,69.3C68.5,69.2 69.9,67.8 70.0,66.1L70.4,61.0C70.5,59.6 69.6,58.3 68.3,57.9L61.7,55.9C60.5,55.5 59.1,55.9 58.3,56.9L56.1,59.5C52.1,57.3 48.6,53.9 46.2,50.0L48.7,47.7C49.7,46.9 50.0,45.5 49.6,44.3L47.4,37.8C46.9,36.4 45.6,35.5 44.2,35.5L39.5,33.5Z" />
+</vector>

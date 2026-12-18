@@ -1,0 +1,5 @@
+{
+  "name": "Phone",
+  "description": "Rooted Android replacement Dialer and SMS app in Kotlin + Jetpack Compose with Material 3 Expressive and Sincorp uplink audio injection.",
+  "requestFramePermissions": []
+}

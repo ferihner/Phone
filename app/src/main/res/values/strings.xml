@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone</string>
+    <string name="dialer_activity_label">Phone</string>
+    <string name="incoming_call_channel_name">Incoming Calls</string>
+    <string name="ongoing_call_channel_name">Ongoing Calls</string>
+    <string name="sms_channel_name">Messages</string>
+    <string name="tab_recents">Recents</string>
+    <string name="tab_keypad">Keypad</string>
+    <string name="tab_contacts">Contacts</string>
+    <string name="tab_messages">Messages</string>
+    <string name="tab_sincorp">Sincorp</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_sincorp">Sincorp</string>
+    <string name="action_stop_and_talk">Stop &amp; Talk</string>
+    <string name="action_hang_up">Hang Up</string>
+    <string name="action_call">Call</string>
+    <string name="action_send">Send</string>
+    <string name="role_setup_title">Set Phone as Default</string>
+    <string name="role_setup_subtitle">Grant default Dialer and SMS roles first, then allow runtime permissions for call logs, contacts, and messaging.</string>
+    <string name="unknown_caller">Unknown</string>
+</resources>
